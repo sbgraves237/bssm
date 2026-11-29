@@ -54,6 +54,6 @@ URL: https://github.com/helske/bssm
 ByteCompile: true
 Encoding: UTF-8
 NeedsCompilation: yes
-RoxygenNote: 7.2.3
 Roxygen: list(markdown = TRUE, 
   roclets = c("namespace", "rd", "srr::srr_stats_roclet"))
+Config/roxygen2/version: 8.1.1
